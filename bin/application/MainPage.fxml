@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox prefHeight="800.0" prefWidth="1400.0"
+	xmlns="http://javafx.com/javafx/23.0.1"
+	xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="application.Dashboard">
+
+	<children>
+		<AnchorPane prefHeight="-1.0" prefWidth="-1.0"
+			VBox.vgrow="ALWAYS">
+			<children>
+				<ImageView fitHeight="327.0" fitWidth="583.0"
+					layoutX="905.0" layoutY="476.0" nodeOrientation="RIGHT_TO_LEFT">
+					<image>
+						<Image url="@images/dashboardBG.jpeg" />
+					</image>
+				</ImageView>
+				<ImageView fitHeight="327.0" fitWidth="583.0"
+					layoutX="322.0" layoutY="476.0">
+					<image>
+						<Image url="@images/dashboardBG.jpeg" />
+					</image>
+				</ImageView>
+				<Rectangle arcHeight="5.0" arcWidth="5.0" fill="#002541"
+					height="800.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0"
+					width="322.0" />
+				<Button fx:id="exit_btn" layoutY="712.0"
+					mnemonicParsing="false" onAction="#handleSaveAction"
+					prefHeight="51.0" prefWidth="322.0"
+					style="-fx-background-color: transparent;" text="EXIT"
+					textFill="WHITE">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Button>
+				<Button fx:id="employees_btn" layoutY="221.0"
+					mnemonicParsing="false" onAction="#handleSaveAction"
+					prefHeight="51.0" prefWidth="322.0"
+					style="-fx-background-color: transparent;" text="EMPLOYEES"
+					textFill="WHITE">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Button>
+
+				<!-- Buttons -->
+				<Button fx:id="dashboard_btn" layoutY="161.0"
+					mnemonicParsing="false" onAction="#handleSaveAction"
+					prefHeight="51.0" prefWidth="322.0"
+					style="-fx-background-color: #001b30;" text="DASHBOARD"
+					textFill="WHITE">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Button>
+				<Text fill="#6e0707" layoutX="7.0" layoutY="67.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="THEASROS">
+					<font>
+						<Font name="Bodoni MT Black" size="50.0" />
+					</font>
+				</Text>
+				<Text fill="WHITE" layoutX="77.0" layoutY="85.0"
+					strokeType="OUTSIDE" strokeWidth="0.0"
+					text="Inventory Managment System" textAlignment="RIGHT"
+					wrappingWidth="231.37969970703125">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Text>
+				<Button fx:id="products_btn" layoutY="281.0"
+					mnemonicParsing="false" onAction="#handleSaveAction"
+					prefHeight="51.0" prefWidth="322.0"
+					style="-fx-background-color: transparent;" text="PRODUCTS"
+					textFill="WHITE">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Button>
+				<Button fx:id="logout_btn" layoutY="341.0"
+					mnemonicParsing="false" onAction="#handleSaveAction"
+					prefHeight="51.0" prefWidth="322.0"
+					style="-fx-background-color: transparent;" text="LOGOUT"
+					textFill="WHITE">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Button>
+				<Rectangle arcHeight="5.0" arcWidth="5.0" fill="#347ab8"
+					height="152.0" layoutX="395.0" layoutY="130.0" stroke="BLACK"
+					strokeType="INSIDE" strokeWidth="0.0"
+					style="-fx-effect: dropshadow(gaussian, gray, 12, 0.6, 4, 4);"
+					width="265.0" />
+				<Rectangle arcHeight="5.0" arcWidth="5.0" fill="#605ca8"
+					height="152.0" layoutX="1065.0" layoutY="130.0" stroke="BLACK"
+					strokeType="INSIDE" strokeWidth="0.0"
+					style="-fx-effect: dropshadow(gaussian, gray, 12, 0.6, 4, 4);"
+					width="265.0" />
+				<Rectangle arcHeight="5.0" arcWidth="5.0" fill="#00a65a"
+					height="152.0" layoutX="732.0" layoutY="130.0" stroke="BLACK"
+					strokeType="INSIDE" strokeWidth="0.0"
+					style="-fx-effect: dropshadow(gaussian, gray, 12, 0.6, 4, 4);"
+					width="265.0" />
+				<Rectangle arcHeight="5.0" arcWidth="5.0" fill="#d81a60"
+					height="152.0" layoutX="397.0" layoutY="343.0" stroke="BLACK"
+					strokeType="INSIDE" strokeWidth="0.0"
+					style="-fx-effect: dropshadow(gaussian, gray, 12, 0.6, 4, 4);"
+					width="265.0" />
+				<Rectangle arcHeight="5.0" arcWidth="5.0" fill="#940000"
+					height="152.0" layoutX="1067.0" layoutY="343.0" stroke="BLACK"
+					strokeType="INSIDE" strokeWidth="0.0"
+					style="-fx-effect: dropshadow(gaussian, gray, 12, 0.6, 4, 4);"
+					width="265.0" />
+				<Rectangle arcHeight="5.0" arcWidth="5.0" fill="#f39c11"
+					height="152.0" layoutX="734.0" layoutY="343.0" stroke="BLACK"
+					strokeType="INSIDE" strokeWidth="0.0"
+					style="-fx-effect: dropshadow(gaussian, gray, 12, 0.6, 4, 4);"
+					width="265.0" />
+				<Text fill="WHITE" layoutX="404.0" layoutY="249.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="PRODUCT"
+					wrappingWidth="148.39642333984375">
+					<font>
+						<Font name="System Bold" size="16.0" />
+					</font>
+				</Text>
+				<Text fill="WHITE" layoutX="741.0" layoutY="463.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="LOW STOCK"
+					wrappingWidth="148.39642333984375">
+					<font>
+						<Font name="System Bold" size="16.0" />
+					</font>
+				</Text>
+				<Text fill="WHITE" layoutX="404.0" layoutY="463.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="EMPLOYEES"
+					wrappingWidth="148.39642333984375">
+					<font>
+						<Font name="System Bold" size="16.0" />
+					</font>
+				</Text>
+				<Text fill="WHITE" layoutX="1076.0" layoutY="247.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="WAREHOUSE"
+					wrappingWidth="148.39642333984375">
+					<font>
+						<Font name="System Bold" size="16.0" />
+					</font>
+				</Text>
+				<Text fill="WHITE" layoutX="741.0" layoutY="248.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="ITEM"
+					wrappingWidth="148.39642333984375">
+					<font>
+						<Font name="System Bold" size="16.0" />
+					</font>
+				</Text>
+				<Text fill="WHITE" layoutX="1076.0" layoutY="463.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="OUT OF STOCK"
+					wrappingWidth="148.39642333984375">
+					<font>
+						<Font name="System Bold" size="16.0" />
+					</font>
+				</Text>
+
+				<ImageView fitHeight="118.0" fitWidth="122.0"
+					layoutX="867.0" layoutY="375.0" opacity="0.5">
+					<image>
+						<Image url="@images/lowQuantity.png" />
+					</image>
+				</ImageView>
+				<ImageView fitHeight="168.0" fitWidth="168.0"
+					layoutX="1186.0" layoutY="352.0" opacity="0.5">
+					<image>
+						<Image url="@images/outOfStock.png" />
+					</image>
+				</ImageView>
+				<ImageView fitHeight="107.0" fitWidth="148.0"
+					layoutX="504.0" layoutY="383.0" opacity="0.5">
+					<image>
+						<Image url="@images/Employees.png" />
+					</image>
+				</ImageView>
+				<ImageView fitHeight="107.0" fitWidth="128.0"
+					layoutX="1198.0" layoutY="168.0" opacity="0.5">
+					<image>
+						<Image url="@images/warehouse.png" />
+					</image>
+				</ImageView>
+				<ImageView fitHeight="145.0" fitWidth="148.0"
+					layoutX="854.0" layoutY="145.0" opacity="0.5">
+					<image>
+						<Image url="@images/item.png" />
+					</image>
+				</ImageView>
+				<ImageView fitHeight="159.0" fitWidth="159.0"
+					layoutX="499.0" layoutY="142.0" opacity="0.5">
+					<image>
+						<Image url="@images/product.png" />
+					</image>
+				</ImageView>
+				<Text fx:id="pcount_txt" fill="WHITE" layoutX="404.0"
+					layoutY="222.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+					<font>
+						<Font name="System Bold" size="96.0" />
+					</font>
+				</Text>
+				<Text fx:id="wcount_txt" fill="WHITE" layoutX="1076.0"
+					layoutY="222.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+					<font>
+						<Font name="System Bold" size="96.0" />
+					</font>
+				</Text>
+				<Text fx:id="icount_txt" fill="WHITE" layoutX="741.0"
+					layoutY="222.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+					<font>
+						<Font name="System Bold" size="96.0" />
+					</font>
+				</Text>
+				<Text fx:id="ecount_txt" fill="WHITE" layoutX="404.0"
+					layoutY="434.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+					<font>
+						<Font name="System Bold" size="96.0" />
+					</font>
+				</Text>
+				<Text fx:id="ocount_txt" fill="WHITE" layoutX="1077.0"
+					layoutY="435.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+					<font>
+						<Font name="System Bold" size="96.0" />
+					</font>
+				</Text>
+				<Text fx:id="lcount_txt" fill="WHITE" layoutX="742.0"
+					layoutY="435.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0">
+					<font>
+						<Font name="System Bold" size="96.0" />
+					</font>
+				</Text>
+
+				<ImageView fitHeight="40.0" fitWidth="40.0" layoutX="14.0"
+					layoutY="109.0">
+					<image>
+						<Image url="@images/user.png" />
+					</image>
+				</ImageView>
+				<Text fx:id="user" fill="WHITE" layoutX="63.0" layoutY="125.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="Unknown">
+					<font>
+						<Font size="14.0" />
+					</font>
+				</Text>
+				<Text fill="WHITE" layoutX="73.0" layoutY="140.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="Online">
+					<font>
+						<Font size="10.0" />
+					</font>
+				</Text>
+				<Circle fill="LIME" layoutX="68.0" layoutY="136.0"
+					radius="3.0" stroke="TRANSPARENT" strokeType="INSIDE" />
+				<Text layoutX="794.0" layoutY="60.0" strokeType="OUTSIDE"
+					strokeWidth="0.0" text="DASHBOARD">
+					<font>
+						<Font size="24.0" />
+					</font>
+				</Text>
+			</children>
+		</AnchorPane>
+	</children>
+</VBox>

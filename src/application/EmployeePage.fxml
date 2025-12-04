@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox prefHeight="800.0" prefWidth="1400.0"
+	xmlns="http://javafx.com/javafx/23.0.1"
+	xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="application.Employee">
+
+	<children>
+		<AnchorPane prefHeight="-1.0" prefWidth="-1.0"
+			VBox.vgrow="ALWAYS">
+			<children>
+				<Rectangle arcHeight="5.0" arcWidth="5.0" fill="#002541"
+					height="800.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0"
+					width="322.0" />
+				<Button fx:id="exit_btn" layoutY="712.0"
+					mnemonicParsing="false" onAction="#handleSaveAction"
+					prefHeight="51.0" prefWidth="322.0"
+					style="-fx-background-color: transparent;" text="EXIT"
+					textFill="WHITE">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Button>
+				<Button fx:id="employees_btn" layoutY="221.0"
+					mnemonicParsing="false" onAction="#handleSaveAction"
+					prefHeight="51.0" prefWidth="322.0"
+					style="-fx-background-color: #001b30;" text="EMPLOYEES"
+					textFill="WHITE">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Button>
+
+				<!-- Buttons -->
+				<Button fx:id="dashboard_btn" layoutY="161.0"
+					mnemonicParsing="false" onAction="#handleSaveAction"
+					prefHeight="51.0" prefWidth="322.0"
+					style="-fx-background-color: transparent;" text="DASHBOARD"
+					textFill="WHITE">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Button>
+				<Text fill="#6e0707" layoutX="7.0" layoutY="67.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="THEASROS">
+					<font>
+						<Font name="Bodoni MT Black" size="50.0" />
+					</font>
+				</Text>
+				<Text fill="WHITE" layoutX="77.0" layoutY="85.0"
+					strokeType="OUTSIDE" strokeWidth="0.0"
+					text="Inventory Managment System" textAlignment="RIGHT"
+					wrappingWidth="231.37969970703125">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Text>
+				<Button fx:id="products_btn" layoutY="281.0"
+					mnemonicParsing="false" onAction="#handleSaveAction"
+					prefHeight="51.0" prefWidth="322.0"
+					style="-fx-background-color: transparent;" text="PRODUCTS"
+					textFill="WHITE">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Button>
+				<Button fx:id="logout_btn" layoutY="341.0"
+					mnemonicParsing="false" onAction="#handleSaveAction"
+					prefHeight="51.0" prefWidth="322.0"
+					style="-fx-background-color: transparent;" text="LOGOUT"
+					textFill="WHITE">
+					<font>
+						<Font size="16.0" />
+					</font>
+				</Button>
+				<TableView fx:id="employee_tbl" layoutX="323.0"
+					layoutY="33.0" prefHeight="767.0" prefWidth="1081.0">
+					<columns>
+						<TableColumn id="emp_firstname" fx:id="emp_firstname"
+							prefWidth="169.99996948242188" resizable="false" sortable="false"
+							text="First Name" />
+						<TableColumn fx:id="emp_lastname" minWidth="0.0"
+							prefWidth="159.3333740234375" resizable="false" sortable="false"
+							text="Last Name" />
+						<TableColumn fx:id="emp_warehouse"
+							minWidth="6.00006103515625" prefWidth="126.0" resizable="false"
+							sortable="false" text="Warehouse" />
+						<TableColumn fx:id="emp_id"
+							prefWidth="99.33331298828125" resizable="false" sortable="false"
+							text="ID" />
+						<TableColumn fx:id="emp_role"
+							prefWidth="130.66668701171875" resizable="false" sortable="false"
+							text="Role" />
+						<TableColumn fx:id="emp_email"
+							prefWidth="393.33333333333326" resizable="false" sortable="false"
+							text="Email" />
+					</columns>
+				</TableView>
+				<Button fx:id="addemp_btn" layoutX="323.0" layoutY="8.0"
+					mnemonicParsing="false" onAction="#addEmployee" prefHeight="25.0"
+					prefWidth="540.5" style="-fx-background-color: green;" text="ADD"
+					textFill="WHITE" visible="false" />
+				<Button fx:id="delemp_btn" layoutX="864.0" layoutY="8.0"
+					mnemonicParsing="false" onAction="#deleteEmployee"
+					prefHeight="25.0" prefWidth="540.5"
+					style="-fx-background-color: red;" text="DELETE" textFill="WHITE"
+					visible="false" />
+
+				<ImageView fitHeight="40.0" fitWidth="40.0" layoutX="14.0"
+					layoutY="109.0">
+					<image>
+						<Image url="@images/user.png" />
+					</image>
+				</ImageView>
+				<Text fx:id="user" fill="WHITE" layoutX="63.0" layoutY="125.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="Unknown">
+					<font>
+						<Font size="14.0" />
+					</font>
+				</Text>
+				<Text fill="WHITE" layoutX="73.0" layoutY="140.0"
+					strokeType="OUTSIDE" strokeWidth="0.0" text="Online">
+					<font>
+						<Font size="10.0" />
+					</font>
+				</Text>
+				<Circle fill="LIME" layoutX="68.0" layoutY="136.0"
+					radius="3.0" stroke="TRANSPARENT" strokeType="INSIDE" />
+
+			</children>
+		</AnchorPane>
+	</children>
+</VBox>
